@@ -1,0 +1,14 @@
+{
+  "slug": "ButterflyTheorem",
+  "issue": "TuriMath/butterfly-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, Butterfly theorem (after R. A. Johnson, Advanced Euclidean Geometry, p. 78)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["mem_affineSpan_pair_iff_exists_lineMap_eq", "affineSpan_pair_le_of_mem_of_mem", "EuclideanSpace.dist_eq", "midpoint_eq_smul_add"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved in coordinates (statement B), transferred to A via Equiv. Chords parametrised from M: A = M - s v, B = M + (1-s) v, etc. Circle gives 2 m.v = (2s-1)|v|^2 and s(1-s)|v|^2 = R - |m|^2 (equal for both chords); collinearity of A,D,X and B,C,Y give two linear equations in the offsets lam, mu along PQ; the 2D identity (m.v)(u x e) - (m.u)(v x e) = (m.e)(u x v) with m perpendicular to e finishes it. Segment bounds on X, Y and non-parallelism to PQ are not needed; only c = v x u != 0. Hardest part was the A<->B equivalence bookkeeping, not the maths."
+}
