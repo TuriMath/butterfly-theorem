@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+dcb3671302772ef11802a87aad3f3c6b555730dc54ed96672612660856523f75  Theorems/ButterflyTheorem/A.lean
+98a5f23d058efaa51606d46e8219f3e33e45cd4dc62a5f58dec33bcce3e34131  Theorems/ButterflyTheorem/B.lean
+3b6c4ce171589963cce268c24b882e7314377c517856e5c8c603f735374e1db0  Theorems/ButterflyTheorem/Equiv.lean
