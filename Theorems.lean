@@ -2,3 +2,4 @@
 import Theorems.ButterflyTheorem.A
 import Theorems.ButterflyTheorem.B
 import Theorems.ButterflyTheorem.Equiv
+import Theorems.ButterflyTheorem.Proof
